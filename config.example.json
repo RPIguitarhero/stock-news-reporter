@@ -1,0 +1,14 @@
+{
+  "regions": [
+    "us"
+  ],
+  "extra_symbols": [],
+  "move_threshold_percent": 4.0,
+  "check_interval_minutes": 60,
+  "summary_granularity": "medium",
+  "include_charts": true,
+  "max_news_per_stock": 5,
+  "max_movers": 15,
+  "lookback_days": 7,
+  "report_directory": "reports"
+}

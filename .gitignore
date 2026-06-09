@@ -1,0 +1,5 @@
+.stock_news_state.json
+.venv/
+config.json
+reports/
+__pycache__/
